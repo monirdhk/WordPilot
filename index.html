@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Pilot – Bangla Vocabulary | Learn English for BCS, Bank, GRE &amp; Exams</title>
+  <meta name="description" content="Word Pilot is an independent Android vocabulary learning app by Shikhor Labs with 5,200+ English words, Bangla meanings, pronunciation, example sentences, quizzes, and offline study for BCS, Bank Job, GRE, IELTS, University Admission, SSC, HSC, and Class Eight.">
+  <meta name="theme-color" content="#12529A">
+  <link rel="canonical" href="https://monirdhk.github.io/WordPilot/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Word Pilot – Bangla Vocabulary">
+  <meta property="og:description" content="Learn 5,200+ English words with clear Bangla meanings, pronunciation, quizzes, and offline support for BCS, Bank Job, GRE, IELTS, Admission, SSC &amp; HSC.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://monirdhk.github.io/WordPilot/">
+  <meta property="og:image" content="https://monirdhk.github.io/WordPilot/assets/og-banner.png">
+  <meta property="og:image:alt" content="Word Pilot – Bangla Vocabulary open book and compass illustration">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Word Pilot – Bangla Vocabulary">
+  <meta name="twitter:description" content="5,200+ English words with Bangla meanings, pronunciation, quizzes, and offline study for Bangladeshi competitive exams.">
+  <meta name="twitter:image" content="https://monirdhk.github.io/WordPilot/assets/og-banner.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Word Pilot – Bangla Vocabulary",
+    "operatingSystem": "Android",
+    "applicationCategory": "EducationalApplication",
+    "description": "Independent Android vocabulary learning app offering 5,200+ English words with Bangla meanings, pronunciation, example sentences, quizzes, cloud sync, and offline learning for BCS, Bank Job, GRE, IELTS, University Admission, SSC, HSC, and Class Eight.",
+    "url": "https://monirdhk.github.io/WordPilot/",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.shikhorlabs.wordpilot",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Shikhor Labs",
+      "email": "monir.xcd@gmail.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home-link">
+        <img src="./favicon.svg" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-text">
+          <span class="brand-name">Word Pilot</span>
+          <span class="brand-sub" data-i18n="brand_sub">by Shikhor Labs</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#tracks" class="nav-link" id="nav-link-tracks" data-i18n="nav_tracks">Exam Tracks</a>
+        <a href="#features" class="nav-link" id="nav-link-features" data-i18n="nav_features">Features</a>
+        <a href="#workflow" class="nav-link" id="nav-link-workflow" data-i18n="nav_workflow">How It Works</a>
+        <a href="#faq" class="nav-link" id="nav-link-faq" data-i18n="nav_faq">FAQ</a>
+        <a href="./privacy.html" class="nav-link" id="nav-link-privacy" data-i18n="nav_privacy">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" id="lang-btn-en" data-lang-switch="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" id="lang-btn-bn" data-lang-switch="bn" aria-pressed="false">বাংলা</button>
+        </div>
+
+        <a href="https://play.google.com/store/apps/details?id=com.shikhorlabs.wordpilot" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm header-cta" id="header-play-cta">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M4.5 2.8c-.3.3-.5.8-.5 1.4v15.6c0 .6.2 1.1.5 1.4l.1.1 8.8-8.8v-.2L4.6 2.7l-.1.1zm11.8 11.7-2.9-2.9v-.2l2.9-2.9.1.1 3.5 2c1 .6 1 1.5 0 2l-3.5 2-.1-.1zm-2.9-2.8-8.8 8.8c.3.3.9.4 1.6 0l10.2-5.8-3-3zm0-.4 3-3L6.2 2.5c-.7-.4-1.3-.3-1.6 0l8.8 8.8z"/>
+          </svg>
+          <span data-i18n="cta_play">Get on Google Play</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="aria_menu" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav class="mobile-nav-list" aria-label="Mobile navigation">
+      <a href="#tracks" class="mobile-nav-link" id="mobile-link-tracks" data-i18n="nav_tracks">Exam Tracks</a>
+      <a href="#features" class="mobile-nav-link" id="mobile-link-features" data-i18n="nav_features">Features</a>
+      <a href="#workflow" class="mobile-nav-link" id="mobile-link-workflow" data-i18n="nav_workflow">How It Works</a>
+      <a href="#faq" class="mobile-nav-link" id="mobile-link-faq" data-i18n="nav_faq">FAQ</a>
+      <a href="./privacy.html" class="mobile-nav-link" id="mobile-link-privacy" data-i18n="nav_privacy">Privacy</a>
+    </nav>
+    <a href="https://play.google.com/store/apps/details?id=com.shikhorlabs.wordpilot" target="_blank" rel="noopener noreferrer" class="btn btn-primary mobile-drawer-cta" id="mobile-play-cta">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M4.5 2.8c-.3.3-.5.8-.5 1.4v15.6c0 .6.2 1.1.5 1.4l.1.1 8.8-8.8v-.2L4.6 2.7l-.1.1zm11.8 11.7-2.9-2.9v-.2l2.9-2.9.1.1 3.5 2c1 .6 1 1.5 0 2l-3.5 2-.1-.1zm-2.9-2.8-8.8 8.8c.3.3.9.4 1.6 0l10.2-5.8-3-3zm0-.4 3-3L6.2 2.5c-.7-.4-1.3-.3-1.6 0l8.8 8.8z"/>
+      </svg>
+      <span data-i18n="cta_play">Get on Google Play</span>
+    </a>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">Independent Android App · Shikhor Labs</p>
+          <h1 class="hero-title" data-i18n="hero_title">Build stronger English vocabulary with clear Bangla meanings.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">Word Pilot helps Bangladeshi students, job seekers, and exam candidates master 5,200+ English words with Bangla meanings, pronunciation, example sentences, and smart quizzes—online or completely offline.</p>
+
+          <div class="hero-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.shikhorlabs.wordpilot" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="hero-play-cta">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.5 2.8c-.3.3-.5.8-.5 1.4v15.6c0 .6.2 1.1.5 1.4l.1.1 8.8-8.8v-.2L4.6 2.7l-.1.1zm11.8 11.7-2.9-2.9v-.2l2.9-2.9.1.1 3.5 2c1 .6 1 1.5 0 2l-3.5 2-.1-.1zm-2.9-2.8-8.8 8.8c.3.3.9.4 1.6 0l10.2-5.8-3-3zm0-.4 3-3L6.2 2.5c-.7-.4-1.3-.3-1.6 0l8.8 8.8z"/>
+              </svg>
+              <span data-i18n="cta_play">Get on Google Play</span>
+            </a>
+            <a href="#preview-widget" class="btn btn-secondary" id="hero-preview-cta" data-i18n="hero_secondary">Try Interactive Preview</a>
+          </div>
+
+          <div class="hero-facts" aria-label="App highlights">
+            <div class="fact-item">
+              <span class="fact-value" data-i18n="fact_words_val">5,200+</span>
+              <span class="fact-label" data-i18n="fact_words_lbl">English words</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-value" data-i18n="fact_tracks_val">8</span>
+              <span class="fact-label" data-i18n="fact_tracks_lbl">Exam categories</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-value" data-i18n="fact_offline_val">Offline</span>
+              <span class="fact-label" data-i18n="fact_offline_lbl">Ready anytime</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Android Phone Showcase -->
+        <div class="hero-showcase" id="preview-widget">
+          <div class="phone-frame" aria-label="Interactive Word Pilot preview">
+            <div class="phone-screen">
+              <div class="phone-top">
+                <div class="phone-notch-bar">
+                  <span class="phone-app-label">
+                    <span class="phone-app-dot" aria-hidden="true"></span>
+                    Word Pilot
+                  </span>
+                  <span class="phone-saved-badge">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    <span id="phone-saved-count">0</span>
+                    <span data-i18n="phone_saved">Saved</span>
+                  </span>
+                </div>
+
+                <div class="phone-mode-tabs" role="tablist" aria-label="Preview mode">
+                  <button type="button" role="tab" aria-selected="true" aria-controls="panel-word-card" class="mode-tab is-active" id="tab-mode-word" data-phone-mode="word" data-i18n="tab_word">Word Card</button>
+                  <button type="button" role="tab" aria-selected="false" aria-controls="panel-quick-quiz" class="mode-tab" id="tab-mode-quiz" data-phone-mode="quiz" data-i18n="tab_quiz">Quick Quiz</button>
+                </div>
+              </div>
+
+              <div class="phone-body">
+                <!-- Category Filter Chips -->
+                <div class="deck-filters" role="group" aria-label="Filter vocabulary track">
+                  <button type="button" class="filter-chip is-active" id="filter-all" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
+                  <button type="button" class="filter-chip" id="filter-bcs" data-filter="bcs" aria-pressed="false" data-i18n="filter_bcs">BCS</button>
+                  <button type="button" class="filter-chip" id="filter-bank" data-filter="bank" aria-pressed="false" data-i18n="filter_bank">Bank</button>
+                  <button type="button" class="filter-chip" id="filter-gre" data-filter="gre" aria-pressed="false" data-i18n="filter_gre">GRE</button>
+                  <button type="button" class="filter-chip" id="filter-ielts" data-filter="ielts" aria-pressed="false" data-i18n="filter_ielts">IELTS</button>
+                  <button type="button" class="filter-chip" id="filter-academic" data-filter="academic" aria-pressed="false" data-i18n="filter_hsc">HSC</button>
+                </div>
+
+                <!-- Word Card Panel -->
+                <div class="preview-panel" id="panel-word-card" role="tabpanel" aria-labelledby="tab-mode-word">
+                  <div class="word-card">
+                    <div class="word-card-header">
+                      <span class="word-track-tag" id="card-track-tag">BCS</span>
+                      <div class="card-icon-actions">
+                        <button type="button" class="icon-btn" id="card-speak-btn" data-i18n-aria="aria_speak" aria-label="Listen to pronunciation">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                          </svg>
+                        </button>
+                        <button type="button" class="icon-btn" id="card-fav-btn" aria-pressed="false" data-i18n-aria="aria_fav" aria-label="Save word to favorites">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="word-display">
+                      <h2 class="word-term" id="card-term">Ubiquitous</h2>
+                      <div class="word-meta">
+                        <span class="word-pos" id="card-pos">adjective</span>
+                        <span class="word-ipa" id="card-ipa">/juːˈbɪk.wɪ.təs/</span>
+                      </div>
+                    </div>
+
+                    <div class="word-meaning-block">
+                      <span class="word-label" data-i18n="label_bangla">Bangla Meaning</span>
+                      <p class="word-bangla" id="card-bangla">সর্বব্যাপী</p>
+                    </div>
+
+                    <p class="word-definition" id="card-definition">Present, appearing, or found everywhere at the same time.</p>
+                    <p class="word-example" id="card-example">Smartphones have become ubiquitous across both cities and villages in Bangladesh.</p>
+                    <p class="speak-status" id="card-speak-status" aria-live="polite"></p>
+                  </div>
+
+                  <div class="deck-controls">
+                    <button type="button" class="deck-nav-btn" id="deck-prev-btn">
+                      <span aria-hidden="true">←</span>
+                      <span data-i18n="btn_prev">Previous</span>
+                    </button>
+                    <span class="deck-counter" id="deck-counter">1 / 18</span>
+                    <button type="button" class="deck-nav-btn" id="deck-next-btn">
+                      <span data-i18n="btn_next">Next</span>
+                      <span aria-hidden="true">→</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Quick Quiz Panel -->
+                <div class="preview-panel" id="panel-quick-quiz" role="tabpanel" aria-labelledby="tab-mode-quiz" hidden>
+                  <div class="quiz-card">
+                    <div class="quiz-header">
+                      <span data-i18n="quiz_tag">Choose the Bangla meaning</span>
+                      <span class="quiz-score" id="quiz-score">Score: 0/0</span>
+                    </div>
+
+                    <div class="quiz-prompt-block">
+                      <span class="quiz-prompt-label" id="quiz-word-label" data-i18n="quiz_word_label">English Word</span>
+                      <h2 class="quiz-word" id="quiz-word">Ubiquitous</h2>
+                    </div>
+
+                    <div class="quiz-options" id="quiz-options"></div>
+                    <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+
+                    <button type="button" class="btn btn-primary btn-sm quiz-next-btn" id="quiz-next-btn" data-i18n="quiz_next">Next Question</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="showcase-caption" data-i18n="showcase_caption">Interactive web sample — 18 curated words from the app's 5,200+ vocabulary focus areas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exam Track Explorer -->
+    <section class="section section-tinted" id="tracks">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="tracks_eyebrow">Exam-Focused Categories</p>
+          <h2 class="section-heading" data-i18n="tracks_title">Structured for the exams you actually prepare for.</h2>
+          <p class="section-lead" data-i18n="tracks_lead">Switch categories to explore sample entries across BCS, Bank Job, GRE, IELTS, University Admission, and Class 6–12.</p>
+        </div>
+
+        <div class="track-tabs reveal" role="tablist" aria-label="Exam preparation categories">
+          <button type="button" role="tab" aria-selected="true" aria-controls="track-panel" class="track-tab is-active" id="track-tab-bcs" data-track-key="bcs" data-i18n="track_tab_bcs">BCS</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="track-panel" class="track-tab" id="track-tab-bank" data-track-key="bank" data-i18n="track_tab_bank">Bank Job</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="track-panel" class="track-tab" id="track-tab-gre-ielts" data-track-key="gre-ielts" data-i18n="track_tab_gre_ielts">GRE &amp; IELTS</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="track-panel" class="track-tab" id="track-tab-admission" data-track-key="admission" data-i18n="track_tab_admission">University Admission</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="track-panel" class="track-tab" id="track-tab-school" data-track-key="school" data-i18n="track_tab_school">Class 6–12 (SSC &amp; HSC)</button>
+        </div>
+
+        <div class="track-panel reveal" id="track-panel" role="tabpanel" aria-live="polite">
+          <div class="track-summary">
+            <div>
+              <h3 class="track-title" id="track-title">BCS Preliminary &amp; Written</h3>
+              <p class="track-desc" id="track-desc">High-frequency English vocabulary with crisp Bangla meanings, synonyms context, and clear usage sentences tailored for BCS exam readiness.</p>
+            </div>
+            <span class="track-badge" id="track-badge">Exam-Focused Deck</span>
+          </div>
+
+          <div class="sample-grid" id="sample-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <p class="eyebrow" data-i18n="features_eyebrow">Core Features</p>
+          <h2 class="section-heading" data-i18n="features_title">Everything needed for consistent daily practice.</h2>
+          <p class="section-lead" data-i18n="features_lead">Focused tools designed to make learning, revising, and retaining English vocabulary simple and distraction-free.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                <line x1="9" y1="8" x2="16" y2="8"/>
+                <line x1="9" y1="12" x2="14" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="f1_title">5,200+ Words with Bangla Meanings</h3>
+            <p class="feature-desc" data-i18n="f1_desc">Clear English definitions, accurate Bangla meanings, pronunciation support, and realistic example sentences for everyday understanding.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon feature-icon--accent" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="f2_title">Smart Practice &amp; Quizzes</h3>
+            <p class="feature-desc" data-i18n="f2_desc">Reinforce memory through exam-focused vocabulary practice and interactive quizzes that turn passive reading into active recall.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="f3_title">Fast Instant Search</h3>
+            <p class="feature-desc" data-i18n="f3_desc">Find any word immediately across the vocabulary database whenever you are revising notes or reading an article.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="f4_title">Favorites &amp; Custom Word Lists</h3>
+            <p class="feature-desc" data-i18n="f4_desc">Bookmark tricky words and organize your own personal study lists around upcoming tests or weak areas.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon feature-icon--accent" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="f5_title">Daily Streak &amp; Reminders</h3>
+            <p class="feature-desc" data-i18n="f5_desc">Stay consistent with daily streak tracking and optional reminder notifications that keep your vocabulary habit on schedule.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="f6_title">Offline Learning, Cloud Sync &amp; Backup</h3>
+            <p class="feature-desc" data-i18n="f6_desc">Study anywhere without internet access, export and restore local backups, or sign in to sync progress securely across devices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Study Workflow -->
+    <section class="section section-tinted" id="workflow">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="workflow_eyebrow">How It Works</p>
+          <h2 class="section-heading" data-i18n="workflow_title">A simple routine built for long-term retention.</h2>
+          <p class="section-lead" data-i18n="workflow_lead">Three straightforward steps to turn scattered word lists into a daily study habit.</p>
+        </div>
+
+        <div class="workflow-grid">
+          <div class="workflow-step reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3 class="step-title" data-i18n="s1_title">Pick Your Exam Track</h3>
+            <p class="step-desc" data-i18n="s1_desc">Start with BCS, Bank Job, GRE, IELTS, University Admission, SSC, HSC, or Class Eight—so every session matches your goal.</p>
+          </div>
+
+          <div class="workflow-step reveal">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3 class="step-title" data-i18n="s2_title">Learn, Hear &amp; Quiz Daily</h3>
+            <p class="step-desc" data-i18n="s2_desc">Review English words alongside Bangla meanings, hear pronunciations, read examples, and save difficult words to custom lists.</p>
+          </div>
+
+          <div class="workflow-step reveal">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3 class="step-title" data-i18n="s3_title">Study Offline &amp; Sync Across Devices</h3>
+            <p class="step-desc" data-i18n="s3_desc">Practice uninterrupted offline with local backup &amp; restore, and optionally use Google Sign-In to sync progress across Android devices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <p class="eyebrow" data-i18n="faq_eyebrow">Frequently Asked Questions</p>
+          <h2 class="section-heading" data-i18n="faq_title">Practical answers before you install.</h2>
+          <p class="section-lead" data-i18n="faq_lead">Details on offline usage, data sync, privacy, and how Word Pilot handles account controls.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" id="faq-item-1" open>
+            <summary class="faq-question">
+              <span data-i18n="faq1_q">Can I use Word Pilot without an internet connection?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer" data-i18n="faq1_a">Yes. Word Pilot supports offline learning so you can browse words and study without an active internet connection. Your learning progress is also saved locally on your device.</div>
+          </details>
+
+          <details class="faq-item reveal" id="faq-item-2">
+            <summary class="faq-question">
+              <span data-i18n="faq2_q">Which platforms is Word Pilot available on?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer" data-i18n="faq2_a">Word Pilot – Bangla Vocabulary is an Android application published by Shikhor Labs on Google Play. This website provides an interactive sample preview in your browser.</div>
+          </details>
+
+          <details class="faq-item reveal" id="faq-item-3">
+            <summary class="faq-question">
+              <span data-i18n="faq3_q">How do Cloud Sync and Backup &amp; Restore work?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer" data-i18n="faq3_a">Signing in with Google Sign-In (Firebase Authentication) securely syncs your progress, favorites, and custom lists across devices via Cloud Firestore. You can also export and restore local backups whenever needed.</div>
+          </details>
+
+          <details class="faq-item reveal" id="faq-item-4">
+            <summary class="faq-question">
+              <span data-i18n="faq4_q">How can I delete my account or data?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer" data-i18n-html="faq4_a_html">You can permanently delete your account and associated data directly from the Settings menu inside the Word Pilot app, or send a deletion request to <a href="mailto:monir.xcd@gmail.com">monir.xcd@gmail.com</a>. Read the full <a href="./privacy.html">Privacy Policy</a> for details.</div>
+          </details>
+
+          <details class="faq-item reveal" id="faq-item-5">
+            <summary class="faq-question">
+              <span data-i18n="faq5_q">Is Word Pilot affiliated with any government agency?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer" data-i18n="faq5_a">No. Word Pilot is an independent educational application developed by Shikhor Labs. It is not affiliated with, endorsed by, sponsored by, or representing the Government of Bangladesh, BPSC, NCTB, Bangladesh Bank, or any other government authority.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA Band -->
+    <section class="cta-band" id="download">
+      <div class="container cta-inner">
+        <div class="cta-copy">
+          <p class="cta-eyebrow" data-i18n="cta_eyebrow">Ready to Practice</p>
+          <h2 class="cta-title" data-i18n="cta_title">Start building your vocabulary on Android today.</h2>
+          <p class="cta-desc" data-i18n="cta_desc">Install Word Pilot – Bangla Vocabulary from Google Play for structured exam preparation, offline access, and daily streak tracking.</p>
+          <div class="play-meta-strip" aria-label="Google Play listing highlights">
+            <span class="play-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="play_meta_cat">Education · Android</span>
+            </span>
+            <span class="play-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="play_meta_rating">Rated Everyone</span>
+            </span>
+            <span class="play-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="play_meta_encrypt">Data encrypted in transit</span>
+            </span>
+            <span class="play-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="play_meta_noshare">No third-party data sharing</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="cta-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.shikhorlabs.wordpilot" target="_blank" rel="noopener noreferrer" class="btn btn-light" id="bottom-play-cta">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4.5 2.8c-.3.3-.5.8-.5 1.4v15.6c0 .6.2 1.1.5 1.4l.1.1 8.8-8.8v-.2L4.6 2.7l-.1.1zm11.8 11.7-2.9-2.9v-.2l2.9-2.9.1.1 3.5 2c1 .6 1 1.5 0 2l-3.5 2-.1-.1zm-2.9-2.8-8.8 8.8c.3.3.9.4 1.6 0l10.2-5.8-3-3zm0-.4 3-3L6.2 2.5c-.7-.4-1.3-.3-1.6 0l8.8 8.8z"/>
+            </svg>
+            <span data-i18n="cta_play">Get on Google Play</span>
+          </a>
+          <a href="./privacy.html" class="btn btn-ghost-deep" id="bottom-privacy-cta" data-i18n="cta_privacy">Read Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <img src="./favicon.svg" alt="" width="34" height="34" class="brand-mark">
+            <span class="brand-text">
+              <span class="footer-brand-name">Word Pilot</span>
+              <span class="footer-brand-sub" data-i18n="brand_sub">by Shikhor Labs</span>
+            </span>
+          </div>
+          <p class="footer-about" data-i18n="footer_about">An independent Android vocabulary learning app crafted in Bangladesh for BCS, Bank Job, GRE, IELTS, University Admission, SSC, HSC, and Class Eight learners.</p>
+          <p class="footer-contact">
+            <span data-i18n="footer_support">Support:</span>
+            <a href="mailto:monir.xcd@gmail.com">monir.xcd@gmail.com</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_nav_head">Website</h3>
+          <ul class="footer-links">
+            <li><a href="#tracks" data-i18n="nav_tracks">Exam Tracks</a></li>
+            <li><a href="#features" data-i18n="nav_features">Features</a></li>
+            <li><a href="#workflow" data-i18n="nav_workflow">How It Works</a></li>
+            <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_res_head">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/details?id=com.shikhorlabs.wordpilot" target="_blank" rel="noopener noreferrer" data-i18n="footer_play">Google Play Store</a></li>
+            <li><a href="https://play.google.com/store/apps/developer?id=Shikhor+Labs" target="_blank" rel="noopener noreferrer" data-i18n="footer_dev">Shikhor Labs on Play</a></li>
+            <li><a href="./privacy.html" data-i18n="footer_privacy">Privacy Policy</a></li>
+            <li><a href="https://github.com/monirdhk/WordPilot" target="_blank" rel="noopener noreferrer" data-i18n="footer_github">GitHub Repository</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="disclaimer-box" role="note" aria-label="Government information disclaimer">
+        <p class="disclaimer-title" data-i18n="disc_title">Government Information Disclaimer</p>
+        <p class="disclaimer-text" data-i18n="disc_text">Word Pilot is an independent educational application developed for vocabulary learning and exam preparation. It is not affiliated with, endorsed by, sponsored by, or representing the Government of Bangladesh, Bangladesh Public Service Commission (BPSC), National Curriculum and Textbook Board (NCTB), Bangladesh Bank, or any other government authority or organization. Exam-related educational content is compiled from publicly available resources for learning purposes only. For official and authoritative information, always refer to the respective government websites:</p>
+        <div class="disclaimer-sources">
+          <a href="https://bpsc.gov.bd" target="_blank" rel="noopener noreferrer">BPSC (bpsc.gov.bd)</a>
+          <a href="https://nctb.gov.bd" target="_blank" rel="noopener noreferrer">NCTB (nctb.gov.bd)</a>
+          <a href="https://bb.org.bd" target="_blank" rel="noopener noreferrer">Bangladesh Bank (bb.org.bd)</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 Shikhor Labs. All rights reserved.</span>
+        <span data-i18n="footer_made">MD. Monir Hossain · Bangladesh</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Word Pilot">
+  <rect width="64" height="64" rx="15" fill="#12529A"/>
+  <!-- Open book pages -->
+  <path d="M13 24.5c0-1.66 1.34-3 3-3h9.5c3.04 0 5.5 2.46 5.5 5.5v17.5c-1.5-1.5-3.8-2.5-6.5-2.5H16c-1.66 0-3-1.34-3-3V24.5z" fill="#FAF8F4"/>
+  <path d="M51 24.5c0-1.66-1.34-3-3-3h-9.5c-3.04 0-5.5 2.46-5.5 5.5v17.5c1.5-1.5 3.8-2.5 6.5-2.5H48c1.66 0 3-1.34 3-3V24.5z" fill="#FAF8F4"/>
+  <!-- Subtle spine crease -->
+  <path d="M32 27v17.5" stroke="#12529A" stroke-width="1.5" stroke-opacity="0.28"/>
+  <!-- Compass / Pilot needle rising from book center -->
+  <polygon points="32,9.5 37.5,24.5 32,21.5 26.5,24.5" fill="#C45B26"/>
+</svg>
