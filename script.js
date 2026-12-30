@@ -325,8 +325,11 @@
      ------------------------------------------------------------------------ */
   const I18N = {
     en: {
-      page_title: "Word Pilot – Bangla Vocabulary | Learn English for BCS, Bank, GRE & Exams",
+      page_title: "Word Pilot – BCS & Bank Job English Vocabulary with Bangla Meaning",
       brand_sub: "by Shikhor Labs",
+      nav_vocab: "Job Word List",
+      nav_bcs: "BCS Guide",
+      nav_bank: "Bank Job Guide",
       nav_tracks: "Exam Tracks",
       nav_features: "Features",
       nav_workflow: "How It Works",
@@ -334,9 +337,9 @@
       nav_privacy: "Privacy",
       cta_play: "Get on Google Play",
       hero_eyebrow: "Independent Android App · Shikhor Labs",
-      hero_title: "Build stronger English vocabulary with clear Bangla meanings.",
-      hero_lead: "Word Pilot helps Bangladeshi students, job seekers, and exam candidates master 5,200+ English words with Bangla meanings, pronunciation, example sentences, and smart quizzes—online or completely offline.",
-      hero_secondary: "Try Interactive Preview",
+      hero_title: "BCS & Bank Job English Vocabulary with Clear Bangla Meanings.",
+      hero_lead: "Word Pilot helps Bangladeshi students, job seekers, and exam candidates master 5,200+ English words with Bangla meanings, pronunciation, synonyms, example sentences, and smart quizzes—online or completely offline.",
+      hero_secondary: "Browse Job Word List",
       fact_words_val: "5,200+",
       fact_words_lbl: "English words",
       fact_tracks_val: "8",
@@ -372,6 +375,23 @@
       track_tab_gre_ielts: "GRE & IELTS",
       track_tab_admission: "University Admission",
       track_tab_school: "Class 6–12 (SSC & HSC)",
+      vocab_eyebrow: "Job Vocabulary Reference · BCS, Bank & Govt Exams",
+      vocab_title: "Essential BCS & Bank Job Vocabulary List with Bangla Meaning",
+      vocab_lead: "Search 24 high-frequency competitive exam words by English term, Bangla meaning, or synonym—then dive into our full BCS and Bank Job guides.",
+      vocab_search_ph: "Search English, বাংলা অর্থ, or synonym…",
+      vocab_filter_academic: "HSC / Admission",
+      th_word: "English Word & IPA",
+      th_bangla: "Bangla Meaning",
+      th_synonyms: "Synonyms",
+      th_exam: "Exam Track",
+      guide_bcs_eye: "BCS Exam Preparation",
+      guide_bcs_title: "BCS English Vocabulary Guide (32 Words)",
+      guide_bcs_desc: "High-frequency BCS Preliminary and Written words with Bangla meanings, IPA pronunciation, synonyms, example sentences, and study strategy.",
+      guide_bcs_cta: "Open BCS Guide →",
+      guide_bank_eye: "Bank Recruitment Exams",
+      guide_bank_title: "Bank Job Vocabulary Guide (32 Words)",
+      guide_bank_desc: "Banking, economic, and analytical comprehension words with Bangla meanings, synonyms, finance examples, and Bank Job FAQs.",
+      guide_bank_cta: "Open Bank Job Guide →",
       features_eyebrow: "Core Features",
       features_title: "Everything needed for consistent daily practice.",
       features_lead: "Focused tools designed to make learning, revising, and retaining English vocabulary simple and distraction-free.",
@@ -402,13 +422,15 @@
       faq1_q: "Can I use Word Pilot without an internet connection?",
       faq1_a: "Yes. Word Pilot supports offline learning so you can browse words and study without an active internet connection. Your learning progress is also saved locally on your device.",
       faq2_q: "Which platforms is Word Pilot available on?",
-      faq2_a: "Word Pilot – Bangla Vocabulary is an Android application published by Shikhor Labs on Google Play. This website provides an interactive sample preview in your browser.",
+      faq2_a: "Word Pilot – Bangla Vocabulary is an Android application published by Shikhor Labs on Google Play. This website provides an interactive sample preview and searchable job vocabulary guides in your browser.",
       faq3_q: "How do Cloud Sync and Backup & Restore work?",
       faq3_a: "Signing in with Google Sign-In (Firebase Authentication) securely syncs your progress, favorites, and custom lists across devices via Cloud Firestore. You can also export and restore local backups whenever needed.",
       faq4_q: "How can I delete my account or data?",
       faq4_a_html: "You can permanently delete your account and associated data directly from the Settings menu inside the Word Pilot app, or send a deletion request to <a href=\"mailto:monir.xcd@gmail.com\">monir.xcd@gmail.com</a>. Read the full <a href=\"./privacy.html\">Privacy Policy</a> for details.",
       faq5_q: "Is Word Pilot affiliated with any government agency?",
       faq5_a: "No. Word Pilot is an independent educational application developed by Shikhor Labs. It is not affiliated with, endorsed by, sponsored by, or representing the Government of Bangladesh, BPSC, NCTB, Bangladesh Bank, or any other government authority.",
+      faq6_q: "How should I prepare English vocabulary for BCS and Bank Job exams?",
+      faq6_a_html: "Focus on high-frequency words with accurate Bangla meanings, close synonyms, and real sentence usage rather than random dictionaries. Start with our <a href=\"./bcs-vocabulary.html\">BCS Vocabulary Guide</a> and <a href=\"./bank-job-vocabulary.html\">Bank Job Vocabulary Guide</a>, then practice 15–20 words daily with quizzes and offline revision in Word Pilot.",
       cta_eyebrow: "Ready to Practice",
       cta_title: "Start building your vocabulary on Android today.",
       cta_desc: "Install Word Pilot – Bangla Vocabulary from Google Play for structured exam preparation, offline access, and daily streak tracking.",
@@ -419,7 +441,7 @@
       play_meta_noshare: "No third-party data sharing",
       footer_about: "An independent Android vocabulary learning app crafted in Bangladesh for BCS, Bank Job, GRE, IELTS, University Admission, SSC, HSC, and Class Eight learners.",
       footer_support: "Support:",
-      footer_nav_head: "Website",
+      footer_nav_head: "Vocabulary Guides",
       footer_res_head: "Resources",
       footer_play: "Google Play Store",
       footer_dev: "Shikhor Labs on Play",
@@ -434,8 +456,11 @@
       aria_menu: "Toggle navigation menu"
     },
     bn: {
-      page_title: "Word Pilot – Bangla Vocabulary | বিসিএস, ব্যাংক জব, জিআরই ও পরীক্ষার ইংরেজি শব্দভাণ্ডার",
+      page_title: "Word Pilot – বিসিএস ও ব্যাংক জব ইংরেজি ভোকাবুলারি বাংলা অর্থসহ",
       brand_sub: "Shikhor Labs নির্মিত",
+      nav_vocab: "জব শব্দ তালিকা",
+      nav_bcs: "বিসিএস গাইড",
+      nav_bank: "ব্যাংক জব গাইড",
       nav_tracks: "পরীক্ষার বিভাগ",
       nav_features: "ফিচারসমূহ",
       nav_workflow: "কীভাবে কাজ করে",
@@ -443,9 +468,9 @@
       nav_privacy: "প্রাইভেসি",
       cta_play: "Google Play-তে পান",
       hero_eyebrow: "স্বতন্ত্র অ্যান্ড্রয়েড অ্যাপ · Shikhor Labs",
-      hero_title: "স্পষ্ট বাংলা অর্থসহ ইংরেজি শব্দভাণ্ডার আরও শক্তিশালী করুন।",
-      hero_lead: "বাংলাদেশের শিক্ষার্থী, চাকরিপ্রার্থী ও ভর্তি পরীক্ষার্থীদের জন্য Word Pilot নিয়ে এসেছে ৫,২০০+ ইংরেজি শব্দ—বাংলা অর্থ, উচ্চারণ, উদাহরণ বাক্য ও স্মার্ট কুইজসহ, অনলাইনে কিংবা সম্পূর্ণ অফলাইনে।",
-      hero_secondary: "ইন্টারঅ্যাক্টিভ প্রিভিউ দেখুন",
+      hero_title: "বাংলা অর্থসহ বিসিএস ও ব্যাংক জব ইংরেজি ভোকাবুলারি।",
+      hero_lead: "বাংলাদেশের শিক্ষার্থী, চাকরিপ্রার্থী ও ভর্তি পরীক্ষার্থীদের জন্য Word Pilot নিয়ে এসেছে ৫,২০০+ ইংরেজি শব্দ—বাংলা অর্থ, উচ্চারণ, সমার্থক শব্দ, উদাহরণ বাক্য ও স্মার্ট কুইজসহ, অনলাইনে কিংবা সম্পূর্ণ অফলাইনে।",
+      hero_secondary: "জব শব্দ তালিকা দেখুন",
       fact_words_val: "৫,২০০+",
       fact_words_lbl: "ইংরেজি শব্দ",
       fact_tracks_val: "৮টি",
@@ -481,6 +506,23 @@
       track_tab_gre_ielts: "জিআরই ও আইইএলটিএস",
       track_tab_admission: "বিশ্ববিদ্যালয় ভর্তি",
       track_tab_school: "৬ষ্ঠ–১২শ শ্রেণি (SSC ও HSC)",
+      vocab_eyebrow: "জব ভোকাবুলারি রেফারেন্স · বিসিএস, ব্যাংক ও সরকারি চাকরি",
+      vocab_title: "বাংলা অর্থসহ গুরুত্বপূর্ণ বিসিএস ও ব্যাংক জব শব্দ তালিকা",
+      vocab_lead: "ইংরেজি শব্দ, বাংলা অর্থ বা সমার্থক শব্দ দিয়ে ২৪টি গুরুত্বপূর্ণ পরীক্ষার শব্দ সার্চ করুন—এবং বিস্তারিত পড়ুন বিসিএস ও ব্যাংক জব গাইডে।",
+      vocab_search_ph: "ইংরেজি, বাংলা অর্থ বা সমার্থক শব্দ লিখুন…",
+      vocab_filter_academic: "এইচএসসি / ভর্তি",
+      th_word: "ইংরেজি শব্দ ও উচ্চারণ",
+      th_bangla: "বাংলা অর্থ",
+      th_synonyms: "সমার্থক শব্দ",
+      th_exam: "পরীক্ষার বিভাগ",
+      guide_bcs_eye: "বিসিএস পরীক্ষার প্রস্তুতি",
+      guide_bcs_title: "বিসিএস ইংরেজি ভোকাবুলারি গাইড (৩২টি শব্দ)",
+      guide_bcs_desc: "বিসিএস প্রিলিমিনারি ও লিখিত পরীক্ষার গুরুত্বপূর্ণ শব্দ—বাংলা অর্থ, উচ্চারণ, সমার্থক শব্দ, উদাহরণ বাক্য ও প্রস্তুতির কৌশলসহ।",
+      guide_bcs_cta: "বিসিএস গাইড দেখুন →",
+      guide_bank_eye: "ব্যাংক নিয়োগ পরীক্ষা",
+      guide_bank_title: "ব্যাংক জব ভোকাবুলারি গাইড (৩২টি শব্দ)",
+      guide_bank_desc: "ব্যাংকিং, অর্থনীতি ও বিশ্লেষণধর্মী কম্প্রিহেনশন শব্দ—বাংলা অর্থ, সমার্থক শব্দ, উদাহরণ ও ব্যাংক জব প্রশ্নোত্তরসহ।",
+      guide_bank_cta: "ব্যাংক জব গাইড দেখুন →",
       features_eyebrow: "মূল ফিচারসমূহ",
       features_title: "প্রতিদিনের ধারাবাহিক অনুশীলনের সব উপকরণ।",
       features_lead: "শব্দ শেখা, রিভিশন ও দীর্ঘদিন মনে রাখার প্রক্রিয়াকে সহজ এবং মনোযোগপূর্ণ রাখতে তৈরি প্রয়োজনীয় টুলস।",
@@ -511,13 +553,15 @@
       faq1_q: "ইন্টারনেট সংযোগ ছাড়া কি Word Pilot ব্যবহার করা যাবে?",
       faq1_a: "হ্যাঁ। Word Pilot অফলাইন লার্নিং সাপোর্ট করে, তাই ইন্টারনেট ছাড়াই আপনি শব্দ দেখতে ও পড়তে পারবেন এবং আপনার অগ্রগতি ডিভাইসেই সংরক্ষিত থাকবে।",
       faq2_q: "Word Pilot কোন প্ল্যাটফর্মে পাওয়া যায়?",
-      faq2_a: "Word Pilot – Bangla Vocabulary হলো Shikhor Labs নির্মিত একটি অ্যান্ড্রয়েড অ্যাপ, যা Google Play Store-এ রয়েছে। এই ওয়েবসাইটটি ব্রাউজারে একটি ইন্টারঅ্যাক্টিভ প্রিভিউ দেয়।",
+      faq2_a: "Word Pilot – Bangla Vocabulary হলো Shikhor Labs নির্মিত একটি অ্যান্ড্রয়েড অ্যাপ, যা Google Play Store-এ রয়েছে। এই ওয়েবসাইটটি ব্রাউজারে ইন্টারঅ্যাক্টিভ প্রিভিউ ও সার্চযোগ্য জব ভোকাবুলারি গাইড দেয়।",
       faq3_q: "ক্লাউড সিঙ্ক এবং ব্যাকআপ ও রিস্টোর কীভাবে কাজ করে?",
       faq3_a: "Google Sign-In (Firebase Authentication) ব্যবহার করলে আপনার অগ্রগতি, ফেভারিট ও কাস্টম তালিকা Cloud Firestore-এ নিরাপদে সিঙ্ক থাকে। এছাড়া যে কোনো সময় লোকাল ব্যাকআপ এক্সপোর্ট ও রিস্টোর করতে পারবেন।",
       faq4_q: "আমার অ্যাকাউন্ট বা ডেটা কীভাবে মুছে ফেলব?",
       faq4_a_html: "Word Pilot অ্যাপের Settings মেনু থেকে যে কোনো সময় আপনার অ্যাকাউন্ট ও সকল ডেটা স্থায়ীভাবে মুছে ফেলতে পারবেন, অথবা <a href=\"mailto:monir.xcd@gmail.com\">monir.xcd@gmail.com</a> ঠিকানায় অনুরোধ পাঠাতে পারেন। বিস্তারিত জানতে <a href=\"./privacy.html\">Privacy Policy</a> পড়ুন।",
       faq5_q: "Word Pilot কি কোনো সরকারি প্রতিষ্ঠানের সাথে যুক্ত?",
       faq5_a: "না। Word Pilot হলো Shikhor Labs নির্মিত একটি স্বতন্ত্র শিক্ষামূলক অ্যাপ। এটি বাংলাদেশ সরকার, BPSC, NCTB, বাংলাদেশ ব্যাংক বা অন্য কোনো সরকারি সংস্থার সাথে যুক্ত, অনুমোদিত বা প্রতিনিধিত্বকারী নয়।",
+      faq6_q: "বিসিএস ও ব্যাংক জব পরীক্ষার জন্য ইংরেজি ভোকাবুলারি কীভাবে পড়ব?",
+      faq6_a_html: "এলোমেলো ডিকশনারি মুখস্থ না করে বাংলা অর্থ, সমার্থক শব্দ ও বাস্তব বাক্য ব্যবহারসহ গুরুত্বপূর্ণ শব্দ পড়ুন। শুরু করুন আমাদের <a href=\"./bcs-vocabulary.html\">বিসিএস ভোকাবুলারি গাইড</a> ও <a href=\"./bank-job-vocabulary.html\">ব্যাংক জব ভোকাবুলারি গাইড</a> দিয়ে, এবং প্রতিদিন ১৫–২০টি শব্দ Word Pilot-এ কুইজসহ রিভিশন দিন।",
       cta_eyebrow: "শুরু করতে প্রস্তুত?",
       cta_title: "আজই অ্যান্ড্রয়েডে আপনার শব্দভাণ্ডার সমৃদ্ধ করা শুরু করুন।",
       cta_desc: "সুসংগঠিত পরীক্ষার প্রস্তুতি, অফলাইন ব্যবহার ও ডেইলি স্ট্রিক ট্র্যাকিংয়ের জন্য Google Play থেকে Word Pilot – Bangla Vocabulary ইনস্টল করুন।",
@@ -528,7 +572,7 @@
       play_meta_noshare: "তৃতীয় পক্ষের সাথে ডেটা শেয়ার নয়",
       footer_about: "বিসিএস, ব্যাংক জব, জিআরই, আইইএলটিএস, বিশ্ববিদ্যালয় ভর্তি, এসএসসি, এইচএসসি ও অষ্টম শ্রেণির শিক্ষার্থীদের জন্য বাংলাদেশে তৈরি একটি স্বতন্ত্র অ্যান্ড্রয়েড ভোকাবুলারি অ্যাপ।",
       footer_support: "সাপোর্ট:",
-      footer_nav_head: "ওয়েবসাইট",
+      footer_nav_head: "ভোকাবুলারি গাইড",
       footer_res_head: "রিসোর্স",
       footer_play: "Google Play Store",
       footer_dev: "Play Store-এ Shikhor Labs",
@@ -667,7 +711,7 @@
       statusTimer = null;
     }
 
-    document.querySelectorAll(".icon-btn.is-speaking").forEach((el) => {
+    document.querySelectorAll(".icon-btn.is-speaking, .table-speak-btn.is-speaking").forEach((el) => {
       el.classList.remove("is-speaking");
     });
 
@@ -931,6 +975,13 @@
       }
     });
 
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (key && Object.prototype.hasOwnProperty.call(dict, key)) {
+        el.setAttribute("placeholder", dict[key]);
+      }
+    });
+
     langButtons.forEach((btn) => {
       const isMatch = btn.getAttribute("data-lang-switch") === currentLang;
       btn.classList.toggle("is-active", isMatch);
@@ -1093,27 +1144,80 @@
     { passive: true }
   );
 
-  // Subtle scroll reveal (progressive enhancement)
-  const revealEls = document.querySelectorAll(".reveal");
-  const prefersReduced =
-    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* ------------------------------------------------------------------------
+     8b. Static Job Vocabulary Table (Live Search, Filter & Speech)
+     ------------------------------------------------------------------------ */
+  const tableSearchInput = document.getElementById("vocab-search-input");
+  const tableFilterBtns = document.querySelectorAll("[data-table-filter]");
+  const tableBody = document.getElementById("job-vocab-tbody");
+  const tableCountEl = document.getElementById("vocab-count");
+  const tableEmptyRow = document.getElementById("job-vocab-empty");
+  let activeTableTrack = "all";
 
-  if (prefersReduced || !("IntersectionObserver" in window)) {
-    revealEls.forEach((el) => el.classList.add("is-visible"));
-  } else {
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
-    );
-    revealEls.forEach((el) => observer.observe(el));
+  function filterJobVocabTable() {
+    if (!tableBody) return;
+    const rows = Array.from(tableBody.querySelectorAll("tr[data-search]"));
+    const query = tableSearchInput ? tableSearchInput.value.trim().toLowerCase() : "";
+    let visible = 0;
+
+    rows.forEach((row) => {
+      const track = row.getAttribute("data-track") || "";
+      const haystack = (row.getAttribute("data-search") || "").toLowerCase();
+      const trackMatch = activeTableTrack === "all" || track === activeTableTrack;
+      const queryMatch = !query || haystack.includes(query);
+      const show = trackMatch && queryMatch;
+      row.hidden = !show;
+      if (show) visible += 1;
+    });
+
+    if (tableCountEl) {
+      if (currentLang === "bn") {
+        tableCountEl.textContent =
+          query || activeTableTrack !== "all"
+            ? `${rows.length}টি শব্দের মধ্যে ${visible}টি দেখানো হচ্ছে`
+            : `${rows.length}টি গুরুত্বপূর্ণ পরীক্ষার শব্দ`;
+      } else {
+        tableCountEl.textContent =
+          query || activeTableTrack !== "all"
+            ? `Showing ${visible} of ${rows.length} words`
+            : `${rows.length} high-frequency exam words`;
+      }
+    }
+
+    if (tableEmptyRow) {
+      tableEmptyRow.hidden = visible > 0;
+    }
   }
+
+  if (tableSearchInput) {
+    tableSearchInput.addEventListener("input", filterJobVocabTable);
+  }
+
+  tableFilterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeTableTrack = btn.getAttribute("data-table-filter") || "all";
+      tableFilterBtns.forEach((b) => {
+        const isActive = b.getAttribute("data-table-filter") === activeTableTrack;
+        b.classList.toggle("is-active", isActive);
+        b.setAttribute("aria-pressed", String(isActive));
+      });
+      filterJobVocabTable();
+    });
+  });
+
+  document.querySelectorAll(".table-speak-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const word = btn.getAttribute("data-speak-word");
+      if (word) {
+        speakWord(word, btn, null);
+      }
+    });
+  });
+
+  // Refresh table count whenever language switches
+  langButtons.forEach((btn) => {
+    btn.addEventListener("click", filterJobVocabTable);
+  });
 
   /* ------------------------------------------------------------------------
      9. Initialize
@@ -1121,4 +1225,5 @@
   resetQuizDeck();
   applyLanguage(currentLang);
   renderQuizQuestion();
+  filterJobVocabTable();
 })();

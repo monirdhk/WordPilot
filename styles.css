@@ -1566,17 +1566,404 @@ html[lang="bn"] .cta-eyebrow {
 }
 
 /* ==========================================================================
-   Subtle Scroll Reveal (Progressive Enhancement)
+   SEO & Crawlability: Always-Visible Sections (No Hidden Scroll-Reveal)
    ========================================================================== */
 .reveal {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 550ms var(--ease-out), transform 550ms var(--ease-out);
+  opacity: 1;
+  transform: none;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+/* ==========================================================================
+   Bilingual Hero Summary Note (Visible in EN mode for Bangla SEO crawlers)
+   ========================================================================== */
+.hero-bn-note {
+  margin: -1rem 0 1.85rem;
+  padding: 0.72rem 1rem;
+  background-color: var(--bg-tinted);
+  border-left: 2.5px solid var(--brand);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: var(--font-bangla);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--ink-primary);
+  max-width: 54ch;
+}
+
+html[lang="bn"] .hero-bn-note {
+  display: none;
+}
+
+/* ==========================================================================
+   Searchable Vocabulary Tables & Guide Cards (#job-vocab & Guide Pages)
+   ========================================================================== */
+.vocab-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.vocab-search-wrap {
+  position: relative;
+  flex: 1 1 280px;
+  max-width: 440px;
+}
+
+.vocab-search-icon {
+  position: absolute;
+  left: 0.9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--ink-muted);
+  pointer-events: none;
+}
+
+.vocab-search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.95rem 0.6rem 2.55rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.93rem;
+  color: var(--ink-primary);
+  box-shadow: var(--shadow-xs);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.vocab-search-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.vocab-search-input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(18, 82, 154, 0.14);
+}
+
+.vocab-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.vocab-count {
+  margin: 0 0 0.9rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.vocab-table-wrap {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.vocab-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.vocab-table thead {
+  background-color: var(--bg-tinted);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.vocab-table th {
+  text-align: left;
+  padding: 0.85rem 1rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.vocab-table tbody tr {
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-fast);
+}
+
+.vocab-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.vocab-table tbody tr:hover {
+  background-color: rgba(235, 242, 250, 0.42);
+}
+
+.vocab-table td {
+  padding: 0.95rem 1rem;
+  vertical-align: top;
+  color: var(--ink-secondary);
+}
+
+.vocab-word-cell {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.vocab-word-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.vocab-word-term {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.vocab-word-meta {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.vocab-word-meta .ipa {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.vocab-bangla-cell {
+  font-family: var(--font-bangla);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.vocab-syn-cell {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.vocab-example-cell {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--ink-secondary);
+  max-width: 34ch;
+}
+
+.exam-pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--brand);
+  background-color: var(--brand-soft);
+  padding: 0.22rem 0.55rem;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.exam-pill--accent {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+.table-speak-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-canvas);
+  color: var(--ink-secondary);
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: all var(--transition-fast);
+}
+
+.table-speak-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.table-speak-btn:hover {
+  border-color: var(--brand-soft-border);
+  color: var(--brand);
+  background-color: var(--brand-soft);
+}
+
+.table-speak-btn.is-speaking {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: #ffffff;
+}
+
+.vocab-empty-row td {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+/* Guide Link Cards */
+.guide-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.25rem;
+}
+
+.guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.6rem;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med);
+}
+
+.guide-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--brand-soft-border);
+}
+
+.guide-card-eyebrow {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--brand);
+}
+
+.guide-card-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  line-height: 1.25;
+}
+
+.guide-card-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.guide-card-link {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--brand);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* ==========================================================================
+   Dedicated Vocabulary Guide Pages (BCS & Bank Job)
+   ========================================================================== */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  margin-bottom: 1.25rem;
+}
+
+.breadcrumb a {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.guide-hero {
+  padding-block: clamp(2.5rem, 5vw, 4rem) clamp(2.25rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.guide-hero-title {
+  margin: 0 0 1rem;
+  font-size: clamp(2.05rem, 4.2vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.028em;
+  color: var(--ink-primary);
+  max-width: 24ch;
+}
+
+.guide-hero-bn {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-bangla);
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  font-weight: 600;
+  color: var(--brand);
+  line-height: 1.6;
+}
+
+.guide-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.guide-meta-bar strong {
+  color: var(--ink-primary);
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.tip-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.45rem 1.4rem;
+  box-shadow: var(--shadow-xs);
+}
+
+.tip-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.tip-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  line-height: 1.6;
 }
 
 /* ==========================================================================
@@ -1604,6 +1991,10 @@ html[lang="bn"] .cta-eyebrow {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .tips-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .footer-grid {
     grid-template-columns: 1.2fr 1fr 1fr;
     gap: 2rem;
@@ -1618,6 +2009,81 @@ html[lang="bn"] .cta-eyebrow {
 
   .menu-toggle {
     display: inline-flex;
+  }
+}
+
+/* Mobile Stacked Vocabulary Table Cards (Zero Horizontal Overflow) */
+@media (max-width: 760px) {
+  .vocab-table-wrap {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .vocab-table thead {
+    display: none;
+  }
+
+  .vocab-table,
+  .vocab-table tbody,
+  .vocab-table tr,
+  .vocab-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .vocab-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .vocab-table tbody tr {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.05rem;
+    box-shadow: var(--shadow-xs);
+  }
+
+  .vocab-table tbody tr[hidden] {
+    display: none;
+  }
+
+  .vocab-table td {
+    padding: 0.35rem 0;
+    border: none;
+  }
+
+  .vocab-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-muted);
+    margin-bottom: 0.15rem;
+  }
+
+  .vocab-table td.vocab-td-word::before {
+    display: none;
+  }
+
+  .vocab-table td.vocab-td-word {
+    padding-bottom: 0.55rem;
+    margin-bottom: 0.35rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .vocab-example-cell {
+    max-width: none;
+  }
+
+  .guide-cards-grid,
+  .tips-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1708,10 +2174,5 @@ html[lang="bn"] .cta-eyebrow {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-  }
-
-  .reveal {
-    opacity: 1 !important;
-    transform: none !important;
   }
 }
